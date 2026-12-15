@@ -1,0 +1,24 @@
+/* Your component only. Safe to copy into the team's assets folder. */
+.scoring-custom{color:#203044;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.scoring-custom-intro{display:flex;align-items:center;justify-content:space-between;gap:9px;color:#637284;font-size:12px;margin-bottom:12px}
+.scoring-custom .small-button{border:1px solid #cfdae5;background:#f5f9fc;border-radius:7px;padding:8px 10px;font-size:12px;cursor:pointer}
+.scoring-custom .small-button:disabled{opacity:.55;cursor:default}
+.scoring-bar-svg{width:100%;max-width:720px;display:block;height:auto}
+.scoring-legend{display:flex;gap:16px;flex-wrap:wrap;color:#41536a;font-size:12px;margin:12px 0 17px}
+.scoring-legend i,.fingerprint-metric i{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.scoring-fingerprint{border:1px solid #e0e7ef;background:#f7fafc;border-radius:10px;padding:15px}
+.fingerprint-title{display:flex;flex-direction:column;gap:4px}
+.fingerprint-title strong{font-size:15px}.fingerprint-title span{font-size:12px;color:#637284}
+.fingerprint-body{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.fingerprint-metrics{display:flex;flex:1;min-width:130px;flex-direction:column;gap:16px}
+.fingerprint-metric{display:flex;justify-content:space-between;gap:14px;color:#52657a;font-size:13px}
+.fingerprint-metric strong{font-size:18px;color:#173e58}
+/* Minimal preview-only styles. They don't target other dashboard chart classes. */
+.demo-page{max-width:850px;margin:0 auto;padding:20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#22364a}
+.demo-page h1{margin:8px 0}.demo-subtitle,.demo-footnote{color:#627489;font-size:13px}
+.demo-controls{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:15px;background:#f6f9fc;border-radius:9px;margin:19px 0}
+.demo-controls label{display:block;font-size:13px;font-weight:600;margin-bottom:7px}
+.demo-controls button{border:0;border-radius:6px;background:#256184;color:white;padding:11px 15px;cursor:pointer}
+.demo-chart-card{border:1px solid #e0e8f0;border-radius:11px;background:white;padding:18px;margin-top:13px}
+.demo-message{color:#405b6c;font-size:13px;min-height:16px}
+@media(max-width:620px){.demo-controls{grid-template-columns:1fr}.demo-page{padding:12px}.demo-chart-card{padding:8px}}
