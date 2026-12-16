@@ -1,11 +1,7 @@
 """Custom Dash/React scoring visualization (no Plotly or npm required)."""
 from dash.development.base_component import Component
 
-<<<<<<< HEAD
 __version__ = "0.1.0"
-=======
-__version__ = "0.0.1"
->>>>>>> main
 
 _js_dist = [{"relative_package_path": "scoring_component.js", "namespace": "nba_custom"}]
 
